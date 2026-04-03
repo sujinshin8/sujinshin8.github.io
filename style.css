@@ -1,0 +1,9 @@
+body {
+    background-color: #ffffff;
+    font-family: sans-serif;
+    color: #204dce;
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
