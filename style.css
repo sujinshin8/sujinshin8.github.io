@@ -12,3 +12,31 @@ body {
 ul li {
     line-height: 1.4;
   }
+
+  /* @media screen and (max-width: 768px) {
+    .company-name {
+      margin-right:8px;
+    }
+  } */
+
+.company-name {
+    margin-right:8px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.job-title {
+    margin-right: 5px;
+    letter-spacing: 1px;
+}
+
+.date-range {
+    font-weight: 400;
+    margin-right: 20px;
+}
+
+  @media screen and (max-width: 776px) {
+    .date-range {
+      margin-right:0px;
+    }
+  }
