@@ -40,3 +40,27 @@ ul li {
       margin-right:0px;
     }
   }
+
+  .name-banner {
+    width: 100%;
+    background-color: #ebece5;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  @media screen and (max-width: 665px) {
+    .name-banner {
+      margin-bottom:0px;
+    }
+  }
+
+  .my-photo {
+    width: 175px;
+    height: 175px;
+  }
+
+  @media screen and (max-width: 665px) {
+    .my-photo {
+      margin-bottom:25px;
+    }
+  }
