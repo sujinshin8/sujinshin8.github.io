@@ -1,3 +1,14 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+}
+
 body {
     background-color: #ffffff;
     font-family: sans-serif;
@@ -7,6 +18,16 @@ body {
     align-items: center;
     min-height: 100vh;
     flex-direction: column;
+    /* width: 100%; */
+    max-width: 100%;
+    overflow-x: hidden;
+    overflow-wrap: break-word;
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+}
+
+img {
+    max-width: 100%;
 }
 
 ul li {
@@ -23,16 +44,23 @@ ul li {
     margin-right:8px;
     font-weight: 400;
     letter-spacing: 1px;
+    margin-top: 3px;
+    margin-bottom: 3px;
 }
 
 .job-title {
+    margin-top: 3px;
+    margin-bottom: 3px;
     margin-right: 5px;
     letter-spacing: 1px;
 }
 
 .date-range {
+    margin-top: 3px;
+    margin-bottom: 3px;
     font-weight: 400;
-    margin-right: 20px;
+    padding-right: 20px;
+    padding-left: 20px;
 }
 
   @media screen and (max-width: 776px) {
@@ -48,11 +76,93 @@ ul li {
     margin-bottom: 20px;
   }
 
+  .name-banner h1 {
+    max-width: 100%;
+    padding: 0 12px;
+    box-sizing: border-box;
+  }
+
   @media screen and (max-width: 665px) {
     .name-banner {
       margin-bottom:0px;
     }
   }
+    /* .name-banner h1 {
+      font-size: clamp(1.75rem, 9vw, 3em) !important;
+      letter-spacing: 3px !important;
+    }
+  }
+
+  /* Job title + date rows: stack on narrow screens */
+  .job-header-row {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    /* gap: 8px 12px; */
+    margin-bottom: 15px;
+    margin-top: 15px;
+  }
+
+  .job-header-row > div {
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+
+  @media screen and (max-width: 700px) {
+    .job-header-row {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .job-header-row .date-range {
+      margin-right: 0;
+    }
+  }
+
+  .company-title-container {
+    display: flex;
+    flex-direction: row;
+    padding-left: 20px;
+    flex-wrap: wrap;
+  }
+
+  .job-description-list {
+    margin-top: 0px;
+    padding-right: 10px;
+    padding-left: 50px;
+    color: #1a232a;
+  }
+
+  /* Skills / education label + text rows */
+  /* .text-stack-sm {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px 8px;
+    align-items: baseline;
+  } */
+
+  /* @media screen and (max-width: 700px) {
+    .text-stack-sm {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  } */
+
+  /* Main content width: padding instead of horizontal margin (avoids 100% + margin overflow) */
+  /* .content-column {
+    width: 100%;
+    max-width: 1000px;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+    box-sizing: border-box;
+  } */
+
+  /* Lets flex text column shrink instead of forcing horizontal overflow */
+  /* .about-text {
+    min-width: 0;
+  }  */
 
   .my-photo {
     width: 175px;
@@ -65,6 +175,10 @@ ul li {
     }
   }
 
+  .portfolio-card {
+    transition: transform 0.25s ease;
+  }
+
   .portfolio-card:hover {
     transform: scale(1.05);
-}
+  }

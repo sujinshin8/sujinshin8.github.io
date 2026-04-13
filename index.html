@@ -9,14 +9,9 @@
 <body>
     <div class="name-banner">
     <h1 style="font-weight: 300; letter-spacing: 6px; font-size: 3em; color:#204dce;">SUJIN SHIN</h1>
-    <h4>
     </div>
 
-    <!-- <div>
-        <h2 style="letter-spacing: 2px; margin: 0 0 0 0;">ABOUT ME</h2>
-    </div> -->
-
-    <div style="display: flex; flex-direction: row; align-items: center; max-width: 1000px; padding-top: 20px; justify-content: center; flex-wrap: wrap;">
+    <div style="display: flex; flex-direction: row; align-items: center; padding-top: 20px; justify-content: center; flex-wrap: wrap; max-width: 1000px; ">
 
     <div class="my-photo">
         <img src="my-photo.jpg" alt="portfolio pic" style="width: 100%; height: 100%; object-fit: cover;  object-position:0 1%; border-radius: 50%; display: block;">
@@ -34,35 +29,43 @@
 
     <hr style="margin-top:3em; border: 0; border-top: 3px solid #204dce; width:50%;""></hr>
     <div>
-        <h2 style="font-weight: 300;letter-spacing: 3px; margin-bottom:10px; color: #3a3b3d;">EXPERIENCE</h2>
+        <h2 style="font-weight: 300;letter-spacing: 3px; color: #3a3b3d;">EXPERIENCE</h2>
     </div>
 
 
     
     <div style="display: flex; flex-direction: column; max-width: 1000px;">
         <!-- the city -->
-        <div style="display: flex; flex-direction: row; width: 100%;justify-content: space-between;">
-            <div style="display: flex; flex-direction: row; margin-left: 20px;">
+        <!-- <div style="display: flex; flex-direction: row; width: 100%;justify-content: space-between; flex-wrap: wrap;">
+            <div style="display: flex; flex-direction: row; padding-left: 20px; flex-wrap: wrap;">
+                <h4 class="company-name">The City Newsroom -</h4>
+                <h4 class="job-title">Digital Design Developer</h4>
+            </div>
+            <h4 class="date-range">December 2022 - October 2025</h4>
+        </div> -->
+
+        <div class="job-header-row">
+            <div class="company-title-container">
                 <h4 class="company-name">The City Newsroom -</h4>
                 <h4 class="job-title">Digital Design Developer</h4>
             </div>
             <h4 class="date-range">December 2022 - October 2025</h4>
         </div>
-        <ul style="margin-top: 0px; margin-right: 10px; margin-left:1em; color:#1a232a;">
+        <ul class="job-description-list">
             <li>Develop interactive data visualizations, user tools, <a href="https://projects.thecity.nyc/nyc-subway-quiz-3/" target="_blank" rel="noopener noreferrer">quizzes</a>, and custom story templates using React, Python, and Mapbox delivering content to thousands of readers in a high pressure, high stress, fast paced NYC newsroom </li>
             <li style="margin-top: 9px;">Own end to end development (Product Design, Data Engineering, Software Development) such as creating a technically complex <a href="https://projects.thecity.nyc/election-results-voter-turnout-Harris-Trump-map/" target="_blank" rel="noopener noreferrer">presidential election turnout interactive map application</a> under extreme time constraints</li>
             <li style="margin-top: 9px;">Work cross-functionally and gather ambiguous requirements across teams for interactive news applications and take ownership in refining and expanding ideas and making them come to life </li>
         </ul>
         <!-- indeed -->
-        <div style="display: flex; flex-direction: row; width: 100%;justify-content: space-between;">
-            <div style="display: flex; flex-direction: row; margin-left: 20px;">
+        <div class="job-header-row">
+            <div class="company-title-container">
                 <h4 class="company-name">Indeed -</h4>
                 <h4 class="job-title">Software Engineer Apprentice</h4>
-                <h4 style="letter-spacing: 1px; font-weight: 400; margin-right:5px">(Full-time)</h4>
+                <h4 style="letter-spacing: 1px; font-weight: 400; margin-right:3px; margin-top: 3px; margin-bottom: 5px;">(Full-time)</h4>
             </div>
             <h4 class="date-range">August 2022 - January 2023</h4>
         </div>
-        <ul style="margin-top: 0px; margin-right: 10px; margin-left:1em;">
+        <ul class="job-description-list">
             <li>
                 <a href="https://partner.indeed.com/goodwill/" target="_blank" rel="noopener noreferrer">Developed UI components in React & Typescript for underserved jobs seekers as a part of Indeed’s Social Impact Team</a>
             </li>
@@ -70,14 +73,14 @@
             <li style="margin-top: 9px;">Collaborated with Product, Design, & Engineering teams to implement A/B testing for UI/UX improvements </li>
         </ul>
                 <!-- beta nyc-->
-                <div style="display: flex; flex-direction: row; width: 100%;justify-content: space-between;">
-                    <div style="display: flex; flex-direction: row; margin-left: 20px;">
+                <div class="job-header-row">
+                    <div class="company-title-container">
                         <h4 class="company-name">BetaNYC -</h4>
                         <h4 class="job-title">Civic Innovation Lab Apprentice</h4>
                     </div>
                     <h4 class="date-range">August 2022 - January 2023</h4>
                 </div>
-                <ul style="margin-top: 0px; margin-right: 10px; margin-left:1em;">
+                <ul class="job-description-list">
                     <li>Partnered with NYC government entities and non-profits to develop interactive data visualizations & maps, using React and Mapbox to support efforts to create more informed policy proposals and decisions</li>
                     <li style="margin-top: 9px;">An example of a project is <a href="https://council.nyc.gov/press/2025/07/30/2928/" target="_blank" rel="noopener noreferrer">assisting Council Member Gale Brewer shape policy in expanding access to school playgrounds</a> after school hours by mapping playgrounds in NYC</li>
                     <li style="margin-top: 9px;">Assisted with <a href="https://opendataweek.nyc/" target="_blank" rel="noopener noreferrer">Open Data Week</a>, a festival of community-driven events celebrating public data including BetaNYC’s annual civic tech conference, the School of Data</li>
@@ -85,27 +88,27 @@
 
 
                 <!-- Peridance Center -->
-                <div style="display: flex; flex-direction: row; width: 100%;justify-content: space-between;">
-                    <div style="display: flex; flex-direction: row; margin-left: 20px;">
+                <div class="job-header-row">
+                    <div class="company-title-container">
                         <h4 class="company-name">Peridance Center NYC -</h4>
                         <h4 class="job-title">Design Intern</h4>
                     </div>
                     <h4 class="date-range">January 2022 - August 2022</h4>
                 </div>
-                <ul style="margin-top: 0px; margin-right: 10px; margin-left:1em;">
+                <ul class="job-description-list">
                     <li>Created and designed marketing and outreach materials for <a href="https://www.peridance.com/" target="_blank" rel="noopener noreferrer">Peridance programming</a></li>
                     <li style="margin-top: 9px;">Assisted with front desk operations</li>
                 </ul>
 
                 <!-- Alliance for Downtown New York -->
-                <div style="display: flex; flex-direction: row; width: 100%;justify-content: space-between;">
-                    <div style="display: flex; flex-direction: row; margin-left: 20px;">
+                <div class="job-header-row">
+                    <div class="company-title-container">
                         <h4 class="company-name">Alliance for Downtown New York -</h4>
                         <h4 class="job-title">Geospatial Data Science Intern</h4>
                     </div>
                     <h4 class="date-range">August 2021 - December 2021</h4>
                 </div>
-                <ul style="margin-top: 0px; margin-right: 10px; margin-left:1em;">
+                <ul class="job-description-list">
                     <li>Compiled & analyzed large-scale NYC spatial data using Python & SQL, processing millions of records for land use planning</li>
                     <li style="margin-top: 9px;">Developed a land use map of Lower Manhattan using ArcGIS and Adobe Illustrator</li>
                     <li style="margin-top: 9px;">Created a bus ridership data analysis report for the Alliance's <a href="https://downtownny.com/about-us/services/downtown-connection-bus/" target="_blank" rel="noopener noreferrer">Lower Manhattan free bus service</a> to optimize route planning and reducing inefficiencies</li>
@@ -113,18 +116,18 @@
     </div>
     <hr style="margin-top:2em; border: 0; border-top: 2px solid #204dce; width:50%;""></hr>
 
-    <div style="display: flex; flex-direction: column; max-width: 1000px; width: 100%; margin-left: 2em;">
+    <div style="display: flex; flex-direction: column; max-width: 1000px; width: 100%; padding-left: 2em;">
         <h2 style="font-weight: 300;letter-spacing: 2px; margin-bottom:10px;">TECHNICAL SKILLS</h2>
         <div >
-            <div style="display: flex; flex-direction: row;">
+            <div style="display: flex; flex-direction: row; flex-wrap: wrap;">
                 <h4 style="margin:5px 5px 0 0;">Geospatial & Data Visualization:</h4>
                 <h4 style="margin:5px 0; font-weight: 500;">Mapbox, PostGIS, ArcGIS, QGIS, Datawrapper</h4>
             </div>
-            <div style="display: flex; flex-direction: row;">
+            <div style="display: flex; flex-direction: row; flex-wrap: wrap;">
                 <h4 style="margin:5px 5px 0 0;">Data Engineering & Backend:</h4>
                 <h4 style="margin:5px 0; font-weight: 500;">Python, SQL, Node.js, Express.js, Web Scraping, AWS</h4>
             </div>
-            <div style="display: flex; flex-direction: row;">
+            <div style="display: flex; flex-direction: row; flex-wrap: wrap;">
                 <h4 style="margin:5px 5px 0 0;">Frontend & Design:</h4>
                 <h4 style="margin:5px 0; font-weight: 500;">Typescript/Javascript, React, Product Design, Figma</h4>
             </div>
@@ -134,25 +137,25 @@
 
     <hr style="margin-top:2em; border: 0; border-top: 2px solid #204dce; width:50%;""></hr>
 
-    <div style="display: flex; flex-direction: column; max-width: 1000px; width: 100%; margin-left: 2em;">
+    <div style="display: flex; flex-direction: column; max-width: 1000px; width: 100%; padding-left: 2em;">
         <h2 style="font-weight: 300;letter-spacing: 2px; margin-bottom:10px;">EDUCATION</h2>
         <div>
-            <div style="display: flex; flex-direction: row;">
+            <div style="display: flex; flex-direction: row; flex-wrap: wrap;">
                 <h4 style="margin:5px 0;">Columbia University</h4>
                 <h4 style="margin:5px 5px 0">-</h4>
                 <h4 style="margin:5px 0; font-weight: 500;">MS Computer Science, Current</h4>
             </div>
-            <div style="display: flex; flex-direction: row;">
+            <div style="display: flex; flex-direction: row; flex-wrap: wrap;">
                 <h4 style="margin:5px 0;">The University of Tennessee</h4>
                 <h4 style="margin:5px 5px 0">-</h4>
                 <h4 style="margin:5px 0; font-weight: 500;">BA Geography, GIS & Technology</h4>
             </div>
-            <div style="display: flex; flex-direction: row;">
+            <div style="display: flex; flex-direction: row; flex-wrap: wrap;">
                 <h4 style="margin:5px 0;">The University of Washington</h4>
                 <h4 style="margin:5px 5px 0">-</h4>
                 <h4 style="margin:5px 0; font-weight: 500;">Yearlong Student Exchange (Junior Year)</h4>
             </div>
-            <div style="display: flex; flex-direction: row;">
+            <div style="display: flex; flex-direction: row; flex-wrap: wrap;">
                 <h4 style="margin:5px 0;">Universitat de Barcelona</h4>
                 <h4 style="margin:5px 5px 0">-</h4>
                 <h4 style="margin:5px 0; font-weight: 500;">Study Abroad</h4>
