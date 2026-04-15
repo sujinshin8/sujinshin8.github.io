@@ -46,6 +46,7 @@ ul li {
     letter-spacing: 1px;
     margin-top: 3px;
     margin-bottom: 3px;
+    font-size: 16.5px;
 }
 
 .job-title {
@@ -53,6 +54,7 @@ ul li {
     margin-bottom: 3px;
     margin-right: 5px;
     letter-spacing: 1px;
+    font-size: 16.5px;
 }
 
 .date-range {
